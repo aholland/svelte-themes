@@ -45,7 +45,6 @@
 		"package": "svelte-kit sync && svelte-package",
 		"prepublishOnly": "npm run package",
 		"dev": "vite dev --port=9090",
-		"prepare": "svelte-kit sync || echo ''",
 		"preview": "vite preview"
 	},
 	"devDependencies": {
